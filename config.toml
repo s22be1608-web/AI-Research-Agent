@@ -1,0 +1,9 @@
+[theme]
+base = "light"
+primaryColor = "#3346c9"
+backgroundColor = "#f7f8fd"
+secondaryBackgroundColor = "#e9ecfb"
+textColor = "#171c3d"
+baseRadius = "medium"
+font = "'Source Sans 3':https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap"
+headingFont = "'Fraunces':https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap"
